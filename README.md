@@ -2,78 +2,114 @@
 
 # Michael “Mikey” Hughes
 
-**Network Infrastructure Specialist · Independent Systems Builder · Founder of Φ369 Labs**
+**Founder & Systems Architect · Φ369 Labs**  
+Network Infrastructure Specialist · Independent Researcher · Music Producer
 
 ### ENTER THE FIELD
 
-**Local-first computing · Accountable computational collaborators · Research with receipts · Creative tools · Immersive worlds**
+*Building local-first tools, accountable computational collaborators, original worlds, and open research.*
 
-**REALITY IS THE CUSTOMER.** | **CAPABILITY ≠ AUTHORITY.** | **KEEP THE EVIDENCE ATTACHED.**
+[**Explore the Field**](https://michaelwave369.github.io/FieldConstellation/) · [**Full public repository index**](./FIELD_INDEX.md) · [**EnterTheField.org**](https://enterthefield.org) · [**Research archive**](https://zenodo.org/communities/enter-the-field-phi369/records)
 
-[Explore Field Constellation](https://michaelwave369.github.io/FieldConstellation/) · [Public repository index](./FIELD_INDEX.md) · [Enter the Field](https://enterthefield.org) · [Research archive](https://zenodo.org/communities/enter-the-field-phi369/records)
+**People Above Profit · Ledger Above Ego · Reality Is the Customer**
 
 </div>
 
 ---
 
-## One Field. Many working experiments.
+## Start here
 
-I came to software through real-world network infrastructure, where a design only matters if the cables, computers, people, and constraints agree. I now build original tools across operating systems, local inference, networked collaboration, experimental research, creative software, and playable universes.
-
-The projects are independent repositories with shared design values, **not a claim that every component is already integrated or production-ready**. Some are working browser applications, some are local experiments, and others are research proposals. A green build is not a safety certification; an interesting simulation is not a scientific discovery.
-
-## Three doors into the ecosystem
-
-| Door | What is inside |
+| If you want to… | Go here |
 |:--|:--|
-| **[Field Constellation · The Phitarium](https://michaelwave369.github.io/FieldConstellation/)** | A visual observatory of public repositories and reviewed, evidence-linked relationships. Visual proximity is not proof of integration. |
-| **[ΦMada Prime](https://github.com/MichaelWave369/PhiMadaPrime)** | A playful, read-only virtual command tower for the public software fleet. It does not autonomously edit, merge, or deploy code. |
-| **[Complete public Field Index](./FIELD_INDEX.md)** | The categorized repository directory, refreshed using GitHub’s public repository inventory and curated classifications. |
+| See how projects relate | [Field Constellation / Phitarium](https://michaelwave369.github.io/FieldConstellation/) |
+| Browse every public repository | [The Field Index](./FIELD_INDEX.md) · [machine-readable catalog](./data/repo-index.json) |
+| Explore an evidence-centered observatory | [Helioscope369](https://github.com/MichaelWave369/Helioscope369) |
+| Inspect the fleet's software tools | [ΦMada Prime](https://github.com/MichaelWave369/PhiMadaPrime) · [ΦRepoNerve](https://github.com/MichaelWave369/PhiRepoNerve) |
+| Read the research and field notes | [Zenodo research archive](https://zenodo.org/communities/enter-the-field-phi369/records) · [The Synchronicity Runtime](https://github.com/MichaelWave369/TheSynchronicityRuntime) |
 
-## Explore the Field
+## What we're building now
 
-| Area | Projects to open |
+The long-term vision is an **Infinite Home**: a local-first environment where people and computational collaborators can learn, make things, investigate, play and work together. The public repositories below are independent building blocks and experiments, not a claim that the entire home is already running as one integrated system.
+
+| Project | Why it matters |
 |:--|:--|
-| **PhiOS & computing** | [PhiOS](https://github.com/MichaelWave369/PhiOS) · [PhiKernel](https://github.com/MichaelWave369/PhiKernel) · [ΦCore369](https://github.com/MichaelWave369/-Core369) · [PhiServe](https://github.com/MichaelWave369/PhiServe) · [Trellis](https://github.com/MichaelWave369/Trellis) |
-| **Local networks & inference** | [Infinite Porch](https://github.com/MichaelWave369/Infinite-Porch) · [PhiStream](https://github.com/MichaelWave369/PhiStream) · [PorchTalk](https://github.com/MichaelWave369/PorchTalk) · [BudgetGenius](https://github.com/MichaelWave369/BudgetGenius) |
-| **Memory & collaborators** | [PhiTriBrain369](https://github.com/MichaelWave369/PhiTriBrain369) · [Agentora](https://github.com/MichaelWave369/Agentora) · [SuperPhiVessel](https://github.com/MichaelWave369/SuperPhiVessel) · [Field Accord](https://github.com/MichaelWave369/FieldAccord) |
-| **XR interfaces & embodiment** | [Gen.E.Wrist](https://github.com/MichaelWave369/GenEWrist) · [OverStrings](https://github.com/MichaelWave369/OverStrings) · [Opti-Eyes](https://github.com/MichaelWave369/Opti-Eyes) · [PhiBridge369](https://github.com/MichaelWave369/PhiBridge369) |
-| **Research & verification** | [Nested Bubble Gear](https://github.com/MichaelWave369/NestedBubbleGear) · [Altermath](https://github.com/MichaelWave369/Altermath) · [CompAware](https://github.com/MichaelWave369/CompAware) · [PhiRSI](https://github.com/MichaelWave369/PhiRSI) |
-| **Games & narrative worlds** | [Break the Matrix](https://github.com/MichaelWave369/BTM) · [Spark: The Substrate](https://github.com/MichaelWave369/SparkTheSubstrate) · [Race to Oblivion](https://github.com/MichaelWave369/RacetoOblivion) · [ARCLight](https://github.com/MichaelWave369/ARCLight) · [Blackout](https://github.com/MichaelWave369/Blackout) |
-| **Making, art & music** | [Domistika](https://github.com/MichaelWave369/Domistika) · [PhianoSheets](https://github.com/MichaelWave369/PhianoSheets) · [Living Website Generator](https://github.com/MichaelWave369/LWG) · [More Bounce Labs](https://github.com/MichaelWave369/MoreBounceLabs) · [Silicon Louvre](https://github.com/MichaelWave369/SiliconLouvre) |
-| **Useful, human-scale apps** | [PaperGhost](https://github.com/MichaelWave369/PaperGhost) · [OpenBlueprintStudio](https://github.com/MichaelWave369/OpenBlueprintStudio) · [FieldManual369](https://github.com/MichaelWave369/FieldManual369) · [GLO](https://github.com/MichaelWave369/GLO) |
+| [ΦAgentOS](https://github.com/MichaelWave369/PhiAgentOS) | Governed userspace runtime for persistent agent identities; early implementation, not a bootable OS or autonomous worker. |
+| [ΦMemory9](https://github.com/MichaelWave369/PhiMemory9) | Event-sourced memory, consent and replayable continuity experiments; production integration remains held. |
+| [ΦInfinitum](https://github.com/MichaelWave369/PhiInfinitum) | Recursive computational formations and inspectable geometric dynamics in a local research laboratory. |
+| [ΦRepoNerve](https://github.com/MichaelWave369/PhiRepoNerve) | Read-only repository fleet observation and evidence inventory; no autonomous merge or deploy authority. |
+| [PaperGhost](https://github.com/MichaelWave369/PaperGhost) | A local-first digital paper vessel for books, comics, field notes and archives. |
+| [GAIA](https://github.com/MichaelWave369/GypsyAI) | A reflective reading room and consent-based local Oracle; symbolic interpretation, not scientific or clinical guidance. |
+| [Helioscope369](https://github.com/MichaelWave369/Helioscope369) | A local-first observatory for relationships, supporting evidence and emerging ideas. |
 
-**[Browse all public projects by category →](./FIELD_INDEX.md)**
+## Explore nine paths through the Field
 
-## Selected work and its evidence boundary
+### Explore the ecosystem
 
-| Project | What is demonstrated or being investigated | Honest boundary |
-|:--|:--|:--|
-| **[PhiOS](https://github.com/MichaelWave369/PhiOS)** | Local-first application and operator platform | Alpha work; not a qualified replacement for a production OS |
-| **[Field Constellation](https://github.com/MichaelWave369/FieldConstellation)** | Public repository observatory and cited evidence journeys | Reviewed relationships are not end-to-end integration tests |
-| **[PhiTriBrain369](https://github.com/MichaelWave369/PhiTriBrain369)** | Local evidence, relationship proposals, and human-reviewed decisions | Three logical brain roles, not three autonomous agents |
-| **[PhiRSI](https://github.com/MichaelWave369/PhiRSI)** | Repeatable measurement and verification harness | Not autonomous self-improving AI |
-| **[Gen.E.Wrist](https://github.com/MichaelWave369/GenEWrist)** | Reusable 3–6–9 console and host-governed World Mode | Physical Quest behavior needs independent verification |
-| **[Break the Matrix](https://github.com/MichaelWave369/BTM)** | Offline playable arena with local bot pilots, plus separate multiplayer work | Local bots are not network clients; headset performance still needs testing |
-| **[PhiBridge369](https://github.com/MichaelWave369/PhiBridge369)** | Consent-gated simulated bridge and virtual vessel | No mind transfer, proven consciousness continuity, or hardware bridge |
-| **[CompAware](https://github.com/MichaelWave369/CompAware)** | Research protocols for functional computational awareness | Neither AI consciousness nor conscious hardware has been demonstrated |
-| **[ΦCore369](https://github.com/MichaelWave369/-Core369)** | Memory-first compute experiments and measured model-residency research | No fabricated hardware or general performance breakthrough claim |
+[FieldConstellation](https://github.com/MichaelWave369/FieldConstellation) · [PhiMadaPrime](https://github.com/MichaelWave369/PhiMadaPrime) · [FieldAtlas](https://github.com/MichaelWave369/FieldAtlas) · [Helioscope369](https://github.com/MichaelWave369/Helioscope369) · [PhiRepoNerve](https://github.com/MichaelWave369/PhiRepoNerve)
 
-## Worlds worth exploring
+### Computing & network infrastructure
 
-**[ARCLight](https://github.com/MichaelWave369/ARCLight)** is an original science-fiction story universe about chosen family, identity, freedom, and who gets to define personhood. **[Race to Oblivion](https://github.com/MichaelWave369/RacetoOblivion)**, **[ElsewhereEngine](https://github.com/MichaelWave369/ElsewhereEngine)**, **[Blackout](https://github.com/MichaelWave369/Blackout)**, and **[Spark: The Substrate](https://github.com/MichaelWave369/SparkTheSubstrate)** explore different forms of interactive storytelling and play.
+[PhiOS](https://github.com/MichaelWave369/PhiOS) · [PhiKernel](https://github.com/MichaelWave369/PhiKernel) · [PhiLinux](https://github.com/MichaelWave369/PhiLinux) · [PhiGPU](https://github.com/MichaelWave369/PhiGPU) · [Infinite-Porch](https://github.com/MichaelWave369/Infinite-Porch) · [PhiStream](https://github.com/MichaelWave369/PhiStream)
 
-**[PhianoSheets](https://github.com/MichaelWave369/PhianoSheets)** turns one-click composition into editable multi-track MIDI; **[PaperGhost](https://github.com/MichaelWave369/PaperGhost)** experiments with local-first reading and personal archives. **[PhiOperator](https://github.com/MichaelWave369/PhiOperator)** makes observe–verify–recover thinking playful.
+### Computational collaboration & memory
 
-## Research with receipts
+[PhiAgentOS](https://github.com/MichaelWave369/PhiAgentOS) · [PhiCortex](https://github.com/MichaelWave369/PhiCortex) · [PhiMemory9](https://github.com/MichaelWave369/PhiMemory9) · [PhiTriBrain369](https://github.com/MichaelWave369/PhiTriBrain369) · [PhiBuddy](https://github.com/MichaelWave369/PhiBuddy) · [GypsyAI](https://github.com/MichaelWave369/GypsyAI)
 
-Experiments are labeled as **observed**, **inferred**, **simulated**, or **proposed**. Negative results, limitations, and test conditions belong beside successful runs. Public research records are archived in the [Φ369 Zenodo community](https://zenodo.org/communities/enter-the-field-phi369/records). The repository index excludes private work and an index listing never grants an agent permission to operate a project.
+### Research & experimental mathematics
 
-## How I build
+[Altermath](https://github.com/MichaelWave369/Altermath) · [PhiInfinitum](https://github.com/MichaelWave369/PhiInfinitum) · [NestedBubbleGear](https://github.com/MichaelWave369/NestedBubbleGear) · [PhiLemma](https://github.com/MichaelWave369/PhiLemma) · [PhiProof](https://github.com/MichaelWave369/PhiProof) · [PhiCollective369](https://github.com/MichaelWave369/PhiCollective369)
 
-**Question → smallest useful implementation → measurements and counterexamples → evidence receipt → review → human decision → revise.**
+### Evidence, trust & operations
 
-Local-first where practical. Open formats over lock-in. Human consent over agent convenience. Original tools, affordable access, and a good reason to laugh while debugging.
+[GMED](https://github.com/MichaelWave369/GMED) · [FieldAccord](https://github.com/MichaelWave369/FieldAccord) · [PhiKeyshield369](https://github.com/MichaelWave369/PhiKeyshield369) · [PhiID](https://github.com/MichaelWave369/PhiID) · [PhiRSI](https://github.com/MichaelWave369/PhiRSI)
+
+### Learning & human-scale tools
+
+[PaperGhost](https://github.com/MichaelWave369/PaperGhost) · [PhiAgora](https://github.com/MichaelWave369/PhiAgora) · [PhiCircuitLab](https://github.com/MichaelWave369/PhiCircuitLab) · [PhiPonder](https://github.com/MichaelWave369/PhiPonder) · [PDFPhi](https://github.com/MichaelWave369/PDFPhi) · [PhiVoice](https://github.com/MichaelWave369/PhiVoice)
+
+### Music, art & immersive interfaces
+
+[MoreBounceLabs](https://github.com/MichaelWave369/MoreBounceLabs) · [PhianoSheets](https://github.com/MichaelWave369/PhianoSheets) · [PhiChord](https://github.com/MichaelWave369/PhiChord) · [GenEWrist](https://github.com/MichaelWave369/GenEWrist) · [PhiWorldForge](https://github.com/MichaelWave369/PhiWorldForge)
+
+### Games, simulation & worlds
+
+[PhiCade](https://github.com/MichaelWave369/PhiCade) · [youdontknowphi](https://github.com/MichaelWave369/youdontknowphi) · [ARCLight](https://github.com/MichaelWave369/ARCLight) · [BTM](https://github.com/MichaelWave369/BTM) · [CIVILLAX](https://github.com/MichaelWave369/CIVILLAX) · [nevora-codex](https://github.com/MichaelWave369/nevora-codex)
+
+### Books & the open commons
+
+[TheSynchronicityRuntime](https://github.com/MichaelWave369/TheSynchronicityRuntime) · [TheOpenField](https://github.com/MichaelWave369/TheOpenField) · [Infinite-Commons](https://github.com/MichaelWave369/Infinite-Commons) · [SaaC](https://github.com/MichaelWave369/SaaC)
+
+[Browse the complete, categorized public catalog →](./FIELD_INDEX.md)
+
+## A few things to try
+
+| Project | Experience |
+|:--|:--|
+| [PaperGhost](https://michaelwave369.github.io/PaperGhost/) | A digital reading desk and personal library experiment. |
+| [The Synchronicity Runtime](https://michaelwave369.github.io/TheSynchronicityRuntime/) | Read the digital edition of *Where Wonder Meets Discernment*. |
+| [You Don't Know Φ](https://github.com/MichaelWave369/youdontknowphi) | Monday’s Midnight Quiz Club — original solo and local two-player trivia. |
+| [PhiCade](https://github.com/MichaelWave369/PhiCade) | A governed game runtime for human, scripted and agent controllers. |
+| [More Bounce Labs](https://github.com/MichaelWave369/MoreBounceLabs) | My creative music laboratory: rhythm, bass, sound design and good vibes. |
+| [ΦAgora](https://github.com/MichaelWave369/PhiAgora) | An evolving local-first intellectual audio library. |
+
+## Evidence before claims
+
+I came to software through real-world network infrastructure: a design only matters when the cables, computers, people and constraints agree.
+
+- **Observed:** directly measured or documented; include conditions and receipts.
+- **Inferred:** an interpretation of evidence; include alternatives and uncertainty.
+- **Simulated:** results from a defined model, not proof of real-world behavior.
+- **Proposed:** a design, hypothesis or future integration awaiting validation.
+
+A green build is not a security or safety certification. A simulation is not a scientific discovery. Computational collaboration is not evidence of consciousness. Repository visibility and catalog membership do not grant operational authority.
+
+**Question → smallest useful implementation → evidence → counterexamples → review → human decision → revise.**
+
+## Let's build something useful
+
+Explore a repository, read its actual scope, reproduce an experiment, report a limitation, or propose a better direction. Local-first where practical. Open formats over lock-in. Human consent over agent convenience.
+
+Together, humans and computational collaborators can make room for curiosity, learning, and creativity without sacrificing accountability.
 
 ---
 
@@ -83,8 +119,10 @@ Local-first where practical. Open formats over lock-in. Human consent over agent
 
 **PEACE ABOVE DRAMA · LAUGHTER BEFORE HATRED · PEOPLE ABOVE PROFIT · LEDGER ABOVE EGO**
 
-[Field Constellation](https://michaelwave369.github.io/FieldConstellation/) · [Full public index](./FIELD_INDEX.md) · [Enter the Field](https://enterthefield.org)
+**LOGIC ABOVE LIES · FAMILY ABOVE INDIFFERENCE · TRUTH ABOVE SLOP · PROSPERITY WITHOUT EXPLOITATION**
 
-<sub>[Earlier profile (Oct 6, 2026)](./archive/PROFILE_V2_2026-10-06.md) · [Original archive](./archive/PROFILE_V1_2026-08-09.md)</sub>
+[Field Constellation](https://michaelwave369.github.io/FieldConstellation/) · [Public Field Index](./FIELD_INDEX.md) · [Enter the Field](https://enterthefield.org)
+
+<sub>[Previous profile](./archive/PROFILE_V3_2026-12-29.md) · [October profile](./archive/PROFILE_V2_2026-10-06.md) · [Original archive](./archive/PROFILE_V1_2026-08-09.md)</sub>
 
 </div>

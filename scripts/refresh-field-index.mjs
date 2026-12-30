@@ -27,25 +27,25 @@ const categoryOverrides = overrides.category_overrides || {}
 const labels = overrides.category_labels || {}
 const allowedCategories = overrides.allowed_categories || []
 const categoryOrder = [
-  'CORE_SYSTEMS','INFRASTRUCTURE','COLLABORATORS','RESEARCH','CREATIVE',
-  'GAMES_WORLDS','COMMUNITY_APPS','UTILITIES','FIELD_META','ARCHIVE_REFERENCE','EXPERIMENTAL'
+  'FIELD_META','CORE_SYSTEMS','INFRASTRUCTURE','COLLABORATORS','RESEARCH','CREATIVE',
+  'GAMES_WORLDS','COMMUNITY_APPS','UTILITIES','ARCHIVE_REFERENCE','EXPERIMENTAL'
 ]
 
 const repos = discovered
-  .filter((repo) => !repo.private)
+  .filter((repo) => repo.private === false && repo.visibility === 'public' && repo.owner?.login?.toLowerCase() === OWNER.toLowerCase())
   .map((repo) => {
     const category = categoryOverrides[repo.name] || overrides.default_category || 'EXPERIMENTAL'
     let status = 'ACTIVE'
     if (category === 'ARCHIVE_REFERENCE' || repo.archived) status = 'REFERENCE'
     if (category === 'EXPERIMENTAL') status = 'EXPERIMENTAL'
-    if (featured.has(repo.name)) status = 'FEATURED'
+    if (featured.has(repo.name) && status === 'ACTIVE') status = 'FEATURED'
 
     return {
       name: repo.name,
       url: repo.html_url,
       category,
       status,
-      featured: featured.has(repo.name),
+      featured: status === 'FEATURED',
       archived: Boolean(repo.archived),
       visibility: 'public',
       description: repo.description || null,
@@ -82,95 +82,16 @@ md += `**${repos.length} public repositories indexed** · Snapshot: ${today}\n\n
 md += 'This is the deeper navigation layer behind the [MichaelWave369 profile](./README.md). The profile is the front door; this file is the map.\n\n'
 md += '## Start here\n\n'
 md += '| Lane | Current entry points |\n|---|---|\n'
-for (const [lane, names] of [
-  [
-    "Find your way around",
-    [
-      "FieldConstellation",
-      "PhiMadaPrime",
-      "FieldAtlas",
-      "FieldDeck"
-    ]
-  ],
-  [
-    "Operating systems & compute",
-    [
-      "PhiOS",
-      "PhiKernel",
-      "-Core369",
-      "PhiServe",
-      "Trellis"
-    ]
-  ],
-  [
-    "Local networks & inference",
-    [
-      "Infinite-Porch",
-      "PhiStream",
-      "PorchTalk",
-      "BudgetGenius"
-    ]
-  ],
-  [
-    "Memory, collaboration & evidence",
-    [
-      "PhiTriBrain369",
-      "Agentora",
-      "SuperPhiVessel",
-      "FieldAccord"
-    ]
-  ],
-  [
-    "XR tools & interfaces",
-    [
-      "GenEWrist",
-      "OverStrings",
-      "Opti-Eyes",
-      "PhiBridge369"
-    ]
-  ],
-  [
-    "Research & experimental models",
-    [
-      "NestedBubbleGear",
-      "Altermath",
-      "CompAware",
-      "PhiRSI"
-    ]
-  ],
-  [
-    "Art, music & creative studios",
-    [
-      "Domistika",
-      "PhianoSheets",
-      "LWG",
-      "MoreBounceLabs"
-    ]
-  ],
-  [
-    "Games, simulation & stories",
-    [
-      "BTM",
-      "SparkTheSubstrate",
-      "RacetoOblivion",
-      "ARCLight"
-    ]
-  ],
-  [
-    "Everyday tools & learning",
-    [
-      "PaperGhost",
-      "OpenBlueprintStudio",
-      "FieldManual369",
-      "GLO"
-    ]
-  ]
-]) md += `| **${lane}** | ${names.map(link).join(' · ')} |\n`
+const publicNames = new Set(repos.map(repo => repo.name))
+for (const [lane, names] of overrides.entry_points || []) {
+  const visible = names.filter(name => publicNames.has(name))
+  if (visible.length) md += `| **${lane}** | ${visible.map(link).join(' · ')} |\n`
+}
 md += '\n'
 md += '## How to read this index\n\n'
-md += '- **FEATURED** — a strong current entry point into the ecosystem.\n'
-md += '- **ACTIVE** — listed public project; not a deployment, security, or release certification.\n'
-md += '- **EXPERIMENTAL** — exploratory or not yet confidently classified.\n'
+md += '- **FEATURED** — curated entry point, not certification.\n'
+md += '- **ACTIVE** — catalogued public project; not a deployment, security, or release certification.\n'
+md += '- **EXPERIMENTAL** — exploratory or not yet confidently classified. Categories are navigation aids, not integration claims.\n'
 md += '- **REFERENCE** — archive/reference surface rather than a primary active system.\n\n'
 md += 'Repository visibility on GitHub is the source boundary for this index. **Private repos are never emitted into the public catalog.**\n\n---\n\n'
 
