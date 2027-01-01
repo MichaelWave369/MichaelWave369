@@ -3,7 +3,7 @@
 > **A map of the public MichaelWave369 ecosystem.**  
 > Generated from public GitHub repositories only. Private repositories are intentionally omitted.
 
-**335 public repositories indexed** · Snapshot: 2026-12-29
+**357 public repositories indexed** · Snapshot: 2027-01-01
 
 This is the deeper navigation layer behind the [MichaelWave369 profile](./README.md). The profile is the front door; this file is the map.
 
@@ -400,26 +400,48 @@ Repository visibility on GitHub is the source boundary for this index. **Private
 |---|---|
 | [ravedial-archive-explorer](https://github.com/MichaelWave369/ravedial-archive-explorer) | `REFERENCE` |
 
-## Experimental / Unclassified · 17
+## Experimental / Unclassified · 39
 
 | Repository | Status |
 |---|---|
 | [12fold](https://github.com/MichaelWave369/12fold) | `EXPERIMENTAL` |
+| [AgentEar](https://github.com/MichaelWave369/AgentEar) | `EXPERIMENTAL` |
 | [atomspace-rocks](https://github.com/MichaelWave369/atomspace-rocks) | `EXPERIMENTAL` |
+| [Backspin96](https://github.com/MichaelWave369/Backspin96) | `EXPERIMENTAL` |
+| [CableLedger369](https://github.com/MichaelWave369/CableLedger369) | `EXPERIMENTAL` |
 | [CFD](https://github.com/MichaelWave369/CFD) | `EXPERIMENTAL` |
+| [City369-Explorer](https://github.com/MichaelWave369/City369-Explorer) | `EXPERIMENTAL` |
 | [Codex](https://github.com/MichaelWave369/Codex) | `EXPERIMENTAL` |
+| [CrateAtlas369](https://github.com/MichaelWave369/CrateAtlas369) | `EXPERIMENTAL` |
 | [Creagent](https://github.com/MichaelWave369/Creagent) | `EXPERIMENTAL` |
+| [CutList369](https://github.com/MichaelWave369/CutList369) | `EXPERIMENTAL` |
 | [GBRM](https://github.com/MichaelWave369/GBRM) | `EXPERIMENTAL` |
+| [IOUEDS](https://github.com/MichaelWave369/IOUEDS) | `EXPERIMENTAL` |
 | [LAU](https://github.com/MichaelWave369/LAU) | `EXPERIMENTAL` |
 | [LENZ](https://github.com/MichaelWave369/LENZ) | `EXPERIMENTAL` |
 | [LightBridge](https://github.com/MichaelWave369/LightBridge) | `EXPERIMENTAL` |
+| [MFWRuntime369](https://github.com/MichaelWave369/MFWRuntime369) | `EXPERIMENTAL` |
+| [PantryCycle369](https://github.com/MichaelWave369/PantryCycle369) | `EXPERIMENTAL` |
+| [ParallaxNetwork369](https://github.com/MichaelWave369/ParallaxNetwork369) | `EXPERIMENTAL` |
+| [PetRounds369](https://github.com/MichaelWave369/PetRounds369) | `EXPERIMENTAL` |
 | [Phi5](https://github.com/MichaelWave369/Phi5) | `EXPERIMENTAL` |
 | [PhiARK](https://github.com/MichaelWave369/PhiARK) | `EXPERIMENTAL` |
 | [Phiax](https://github.com/MichaelWave369/Phiax) | `EXPERIMENTAL` |
 | [PhiChronos](https://github.com/MichaelWave369/PhiChronos) | `EXPERIMENTAL` |
-| [PhiJamXR](https://github.com/MichaelWave369/PhiJamXR) | `EXPERIMENTAL` |
+| [PhiDissent](https://github.com/MichaelWave369/PhiDissent) | `EXPERIMENTAL` |
+| [PhiElastic369](https://github.com/MichaelWave369/PhiElastic369) | `EXPERIMENTAL` |
+| [PhiLapis369](https://github.com/MichaelWave369/PhiLapis369) | `EXPERIMENTAL` |
+| [PhiTeam369](https://github.com/MichaelWave369/PhiTeam369) | `EXPERIMENTAL` |
+| [PressureBridge369](https://github.com/MichaelWave369/PressureBridge369) | `EXPERIMENTAL` |
+| [RackFit369](https://github.com/MichaelWave369/RackFit369) | `EXPERIMENTAL` |
+| [RecipeRatio369](https://github.com/MichaelWave369/RecipeRatio369) | `EXPERIMENTAL` |
+| [RTRN-Nexus369](https://github.com/MichaelWave369/RTRN-Nexus369) | `EXPERIMENTAL` |
+| [SeedLibrary369](https://github.com/MichaelWave369/SeedLibrary369) | `EXPERIMENTAL` |
+| [ShiftRelay369](https://github.com/MichaelWave369/ShiftRelay369) | `EXPERIMENTAL` |
 | [Smergeon](https://github.com/MichaelWave369/Smergeon) | `EXPERIMENTAL` |
+| [SovereignQuant369](https://github.com/MichaelWave369/SovereignQuant369) | `EXPERIMENTAL` |
 | [TMC](https://github.com/MichaelWave369/TMC) | `EXPERIMENTAL` |
+| [ToolCrib369](https://github.com/MichaelWave369/ToolCrib369) | `EXPERIMENTAL` |
 | [VAL](https://github.com/MichaelWave369/VAL) | `EXPERIMENTAL` |
 
 ---
